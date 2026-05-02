@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 33% 99%;
+    --foreground: 231 34% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 231 34% 16%;
+    --border: 235 24% 90%;
+    --primary: 243 75% 59%;
+    --primary-foreground: 0 0% 100%;
+    --muted: 236 28% 96%;
+    --muted-foreground: 232 14% 42%;
+  }
+
+  .dark {
+    --background: 233 64% 5%;
+    --foreground: 0 0% 100%;
+    --card: 228 65% 7%;
+    --card-foreground: 0 0% 100%;
+    --border: 230 20% 24%;
+    --primary: 243 75% 59%;
+    --primary-foreground: 0 0% 100%;
+    --muted: 230 30% 12%;
+    --muted-foreground: 0 0% 72%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Satoshi", "Avenir Next", "Segoe UI", sans-serif;
+    background-image:
+      radial-gradient(circle at 10% 0%, rgba(99, 102, 241, 0.14), transparent 28%),
+      radial-gradient(circle at 90% 20%, rgba(129, 140, 248, 0.08), transparent 26%),
+      linear-gradient(to bottom, #f8f9ff, #fcfcff 30%, #ffffff 100%);
+  }
+
+  .dark body {
+    background-image:
+      radial-gradient(circle at 10% 0%, rgba(99, 102, 241, 0.2), transparent 30%),
+      radial-gradient(circle at 90% 20%, rgba(34, 211, 238, 0.12), transparent 28%),
+      linear-gradient(to bottom, #050816, #06091a 40%, #050816 100%);
+  }
+}
